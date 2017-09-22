@@ -1,0 +1,1 @@
+Daily running routine gets boring? Play mode can help you stay interested. Play mode can generate a random running routine depends on your input distance. And there will be missions to complete, such as short goals to pick up dots every 100~1000 meters to help you stay motivated.
