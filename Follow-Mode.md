@@ -1,0 +1,1 @@
+You can request to follow your friend, and if they accept, you will be able to see the location of your friend and the shortest distance between you two.
