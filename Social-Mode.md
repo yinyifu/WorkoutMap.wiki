@@ -1,0 +1,2 @@
+If you are lonely and need some friends, you can enable social mode! With the social mode you can see everyone around you that also has watch map installed and also in social mode so you can find them for a talk and make a friend or two.
+Roles of each Team Members
