@@ -1,0 +1,1 @@
+After you add your one and only couple, you can see the other one and see his/her heart rate no matter where you are! So you can find a good time to call and hangout for a good time.
