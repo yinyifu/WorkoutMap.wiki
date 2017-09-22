@@ -1,0 +1,1 @@
+Want to get to multiple locations in one trip? You can add multiple locations to the destination. Then the map will direct you to those locations in the most efficient manner!
